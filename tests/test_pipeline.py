@@ -774,7 +774,7 @@ def alteracoes_reais():
     from comum import ler_frontmatter
 
     art174 = urn_norma("br:federal:lei.complementar", "2026-01-13", "227") + "!art174"
-    meta, _ = ler_frontmatter(RAIZ / "normas" / "lc-214-2025" / "art-0482-A.md")
+    meta, _ = ler_frontmatter(RAIZ / "normas" / "lc-214-2025" / "art-0482-a.md")
     da_227 = [a for a in meta.get("alterado_por") or [] if "227" in a["anotacao"]]
     checar(da_227 and all(a["ato"] == art174 for a in da_227),
            f"482-A: as anotações da LC 227 ligadas ao art. 174 dela (obteve {da_227[:2]})")
