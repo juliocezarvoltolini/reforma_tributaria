@@ -7694,3 +7694,264 @@ atos:
     o disposto nesta Medida Provisória". Encaminhada ao Congresso pela Mensagem nº 830/2026 (Despachos do Presidente,
     DOU de 04/11/2026, Extra B, p. 4). Câmara dos Deputados: MPV 1399/2026, id 2651183 (API dadosabertos.camara.leg.br).
     Tramitação e prazo de conversão não foram levantados.'
+- id: nfe-nt-2025-002-v1-60-rtc-nf-e-ibs-cbs-is
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2025.002 v.1.60 - Publicada em 04/12/2026"
+  data: '2026-12-04'
+  versao: '1.60'
+  documento_fiscal: NF-e/NFC-e
+  url: "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=t%20PfSKHC1jQ="
+  url_listagem:
+  - https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
+  - https://dfe-portal.svrs.rs.gov.br/NFe/Documentos
+  conferir:
+  - "Reforma Tributária do Consumo – Adequações NF-e / NFC-e Nota Técnica 2025.002-RTC - Versão 1.60 Dezembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=1009, CBS=869, IBSCBS=153, Reforma Tributaria=99. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogada até v1.53). O href da listagem traz espaço literal (conteudo=t PfSKHC1jQ=); o download foi feito com o espaço codificado como %20. Espelhos idênticos (mesmo sha256): https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2025.002_v1.60_RTC_NF-e_IBS_CBS_IS.pdf"
+- id: nfe-nt-2026-005-v1-01-rtc-simplesnacional
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.005 v1.01 - Publicada em 02/12/2026"
+  data: '2026-12-02'
+  versao: '1.01'
+  documento_fiscal: NF-e/NFC-e
+  url: "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=zSgnErINMF8="
+  url_listagem:
+  - https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
+  - https://dfe-portal.svrs.rs.gov.br/NFe/Documentos
+  conferir:
+  - "Reforma Tributária do Consumo – Simples Nacional Nota Técnica 2026.005 - Versão 1.01 Novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=100, CBS=94, IBSCBS=22, Reforma Tributaria=12. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogada: v1.00). Espelhos idênticos (mesmo sha256): https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.01_RTC_SimplesNacional.pdf"
+- id: nfe-nt-2026-006-v1-02-rtc-vinculacaopagamento
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.006 v1.02 - Publicada em 02/12/2026"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: NF-e/NFC-e
+  url: "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=G/xTZsy3NEA="
+  url_listagem:
+  - https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
+  - https://dfe-portal.svrs.rs.gov.br/NFe/Documentos
+  conferir:
+  - "Reforma Tributária do Consumo – Vinculação com a Transação de Pagamento do DF-e Nota Técnica 2026.006 - Versão 1.02 Novembro de 2026"
+  - IBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=2, CBS=1, Reforma Tributaria=1. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01). Espelhos idênticos (mesmo sha256): https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.006_v1.02_RTC_VinculacaoPagamento.pdf"
+- id: nfe-nt-2026-008-v1-02-rtc-valorliquido
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.008 v1.02 - Publicada em 02/12/2026"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: NF-e/NFC-e
+  url: "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=rOcNQUi7Alw="
+  url_listagem:
+  - https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
+  - https://dfe-portal.svrs.rs.gov.br/NFe/Documentos
+  conferir:
+  - "Reforma Tributária do Consumo – Valor Líquido Nota Técnica 2026.008 - Versão 1.02 Novembro de 2026"
+  - IBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=16, CBS=16, Reforma Tributaria=1. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01). Espelhos idênticos (mesmo sha256): https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.008_v1.02_RTC_ValorLiquido.pdf"
+- id: nfe-nt-2026-010-v1-10-danfe-rtc
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.010 v.1.10 - Publicada em 07/12/2026"
+  data: '2026-12-07'
+  versao: '1.10'
+  documento_fiscal: NF-e/NFC-e
+  url: "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bKlqICSxX2g="
+  url_listagem: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
+  conferir:
+  - "Projeto Nota Fiscal Eletrônica Nota Técnica 2026.010 DANFE Reforma Tributária Versão 1.10 – Dezembro 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=85, CBS=63, IBSCBS=2, Reforma Tributaria=8. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogada: v1.00). Em 2026-12-08 o portal SVRS listava só a v1.00."
+- id: nfe-nt-2026-011-v1-00-rtc-eventos
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.011 v.1.00 - Publicada em 07/12/2026"
+  data: '2026-12-07'
+  versao: '1.00'
+  documento_fiscal: NF-e/NFC-e
+  url: "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lCYgbVn2A/A="
+  url_listagem:
+  - https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
+  - https://dfe-portal.svrs.rs.gov.br/NFe/Documentos
+  conferir:
+  - "Reforma Tributária do Consumo – Eventos da NF-e / NFC-e Nota Técnica 2026.011 - RTC - Versão 1.00 Dezembro de 2026"
+  - IBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=114, CBS=91, Reforma Tributaria=54. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). NT nova. Espelhos idênticos (mesmo sha256): https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.011.v_1_0%20_Eventos_RTC.pdf"
+- id: cte-nota-tecnica-2026-004-v102
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica CT-e 2026.004 v1.02 - Publicada em 03/12/2026"
+  data: '2026-12-03'
+  versao: '1.02'
+  documento_fiscal: CT-e/CT-e OS
+  url: "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas="
+  url_listagem: https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=
+  conferir:
+  - "Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2026.004 – Valor Líquido Versão 1.02 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=137, CBS=101, IBSCBS=12, Reforma Tributaria=2. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01). Há arquivo com sha256 diferente (mesma versão) no portal SVRS — ver registro próprio. O link \"Nota Técnica BP-e 2026.005_v1.01\" do Portal CT-e (exibirArquivo.aspx?conteudo=s0ZQrpjTnbQ=) entregou em 2026-12-08 este mesmo arquivo (mesmo sha256), não a NT do BP-e."
+- id: cte-nota-tecnica-2026-004-v1-02-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.004 - v1.02"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: CT-e/CT-e OS
+  url: "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_004_v1.02.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Cte/Documentos
+  conferir:
+  - "Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2026.004 – Valor Líquido Versão 1.02 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=137, CBS=101, IBSCBS=12, Reforma Tributaria=2. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão. Arquivo com sha256 diferente do Portal CT-e (mesma versão) — ver registro cte-nota-tecnica-2026-004-v102."
+- id: cte-nota-tecnica-2026-005-sn-v101
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica CT-e 2026.005_v1.01 - Publicada em 03/12/2026"
+  data: '2026-12-03'
+  versao: '1.01'
+  documento_fiscal: CT-e/CT-e OS
+  url: "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o="
+  url_listagem:
+  - https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=
+  - https://dfe-portal.svrs.rs.gov.br/Cte/Documentos
+  conferir:
+  - "Projeto Conhecimento de Transporte Eletrônico Nota Técnica 2026.005 – Simples Nacional Versão 1.01 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=129, CBS=132, IBSCBS=42, Reforma Tributaria=8. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogada: v1.00). Espelhos idênticos (mesmo sha256): https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.01.pdf"
+- id: bpe-nota-tecnica-2026-004-v1-02
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica BP-e 2026.004_v1.02 - Publicada em 03/12/2026"
+  data: '2026-12-03'
+  versao: '1.02'
+  documento_fiscal: BP-e
+  url: "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=D2LzkpdQzQ4="
+  url_listagem: https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=
+  conferir:
+  - "Projeto Bilhete de Passagem Eletrônico Nota Técnica 2026.004 – Valor Líquido Versão 1.02 novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=44, CBS=43, IBSCBS=5. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01). Há arquivo com sha256 diferente (mesma versão) no portal SVRS — ver registro próprio."
+- id: bpe-nota-tecnica-2026-004-v1-02-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.004 RTC v1.02"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: BP-e
+  url: "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2026_004_v1.02.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos
+  conferir:
+  - "Projeto Bilhete de Passagem Eletrônico Nota Técnica 2026.004 – Valor Líquido Versão 1.02 novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=44, CBS=43, IBSCBS=5. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão. Arquivo com sha256 diferente do Portal CT-e (mesma versão) — ver registro bpe-nota-tecnica-2026-004-v1-02."
+- id: bpe-nota-tecnica-2026-005-sn-v1-01-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.005 - Simples Nacional v1.01"
+  data: '2026-12-02'
+  versao: '1.01'
+  documento_fiscal: BP-e
+  url: "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2026_005_SN_v1.01.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos
+  conferir:
+  - "Projeto Bilhete de Passagem Eletrônico Nota Técnica 2026.005 – Simples Nacional Versão 1.01 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=128, CBS=131, IBSCBS=41, Reforma Tributaria=8. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogada: v1.00). Cópia do SVRS: o link \"Nota Técnica BP-e 2026.005_v1.01 - Publicada em 03/12/2026\" do Portal CT-e (exibirArquivo.aspx?conteudo=s0ZQrpjTnbQ=) entregou em 2026-12-08 a NT CT-e 2026.004 v1.02 (sha256 34a6033a...), não esta."
+- id: bpe-nota-tecnica-2026-006-v1-00
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica BP-e 2026.006 v1.00 - Publicada em 07/12/2026"
+  data: '2026-12-07'
+  versao: '1.00'
+  documento_fiscal: BP-e
+  url: "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=41lDzlbw3co="
+  url_listagem:
+  - https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg=
+  - https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos
+  conferir:
+  - "Projeto Bilhete de Passagem Eletrônico Nota Técnica 2026.006 – Confirmação do Embarque Versão 1.00 dezembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=54, CBS=40, IBSCBS=18, Reforma Tributaria=1. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). NT nova. Datas de publicação divergem entre as listagens: 07/12/2026 no Portal CT-e, 04/12/2026 no SVRS. Espelhos idênticos (mesmo sha256): https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_T%C3%A9cnica_2026_006%20v1.00.pdf"
+- id: nfcom-nota-tecnica-2026-004-v1-02-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.004 v1.02"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: NFCom
+  url: "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2026_004_v1.02.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos
+  conferir:
+  - "Projeto Nota Fiscal Fatura de Serviços de Comunicação Eletrônica Nota Técnica 2026.004 – Valor Líquido Versão 1.02 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=52, CBS=47, IBSCBS=7. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01)."
+- id: nfcom-nota-tecnica-2026-005-sn-v1-01-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.005 - Simples Nacional v1.01"
+  data: '2026-12-02'
+  versao: '1.01'
+  documento_fiscal: NFCom
+  url: "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2026_005_SN_v1.01.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Nfcom/Documentos
+  conferir:
+  - "Projeto Nota Fiscal Fatura de Serviços de Comunicação Eletrônica Nota Técnica 2026.005 – Simples Nacional Versão 1.01 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=128, CBS=131, IBSCBS=41, Reforma Tributaria=12. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogada: v1.00)."
+- id: nf3e-nota-tecnica-2026-004-v1-02-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.004 v1.02"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: NF3e
+  url: "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?sistema=NF3E&tipoArquivo=3&nomeArquivo=NF3e_Nota_Tecnica_2026_004_v1.02.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos
+  conferir:
+  - "Projeto Nota Fiscal de Energia Elétrica Eletrônica Nota Técnica 2026.004 – Valor Líquido Versão 1.02 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=51, CBS=46, IBSCBS=7. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01)."
+- id: nfag-nota-tecnica-2026-004-v1-02-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.004 v1.02"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: NFAg
+  url: "https://dfe-portal.svrs.rs.gov.br/NFAG/DownloadArquivoEstatico/?sistema=NFAG&tipoArquivo=3&nomeArquivo=NFAg_Nota_Tecnica_2026_004_v1.02.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Nfag/Documentos
+  conferir:
+  - "Projeto Nota Fiscal de Água e Saneamento Eletrônica Nota Técnica 2026.004 – Valor Líquido Versão 1.02 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=51, CBS=46, IBSCBS=7. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01)."
+- id: nfgas-nota-tecnica-2026-004-v1-02-svrs
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica 2026.004 v1.02"
+  data: '2026-12-02'
+  versao: '1.02'
+  documento_fiscal: NFGas
+  url: "https://dfe-portal.svrs.rs.gov.br/NFGAS/DownloadArquivoEstatico/?sistema=NFGAS&tipoArquivo=3&nomeArquivo=NFGas_Nota_Tecnica_2026_004_v1.02.pdf"
+  url_listagem: https://dfe-portal.svrs.rs.gov.br/Nfgas/Documentos
+  conferir:
+  - "Projeto Nota Fiscal Eletrônica do Gás Nota Técnica 2026.004 – Valor Líquido Versão 1.02 de novembro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=51, CBS=46, IBSCBS=7. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogadas: v1.00, v1.01)."
+- id: nfse-nota-tecnica-se-cgnfs-e-no-009-versao-1-02-23-10-2026
+  tipo: nota.tecnica
+  orgao: ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)
+  titulo: "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)"
+  data: '2026-10-23'
+  versao: '1.02'
+  documento_fiscal: NFS-e
+  url: "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf"
+  url_listagem: https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc
+  conferir:
+  - "Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (SE/CGNFS-e) Projeto Reforma Tributária do Consumo – Adequações NFS-e Nota Técnica Nº 009 – Versão 1.02 23 de outubro de 2026"
+  - IBSCBS
+  observacao: "Inclusão: direta — Texto extraído contém: IBS=193, CBS=169, IBSCBS=81, Reforma Tributaria=3. Publicação posterior a 2026-10-20 segundo a listagem; levantamento de 2026-12-08, original baixado por curl no computador do usuário (obtencao: manual). Nova versão (catalogada: v1.01)."

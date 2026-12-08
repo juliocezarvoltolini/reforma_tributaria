@@ -1932,6 +1932,72 @@
           "tamanho_nt": "13v2"
         }
       ],
+      "documento_fiscal": "BP-e",
+      "id": "bpe-nota-tecnica-2026-005-sn-v1-01-svrs",
+      "pacote": "bpe-pl-bpe-100b-nt2026-005-rtc-sn-1-00",
+      "tamanho_diverge": [],
+      "titulo": "Nota Técnica 2026.005 - Simples Nacional v1.01",
+      "versao": "1.01"
+    },
+    {
+      "contagem": {
+        "ausente_no_schema": 6,
+        "confere": 5
+      },
+      "contagem_tamanho": {
+        "confere": 2,
+        "nao_comparavel": 3
+      },
+      "divergencias": [
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN",
+          "campo": "gIBSSN",
+          "ocorrencia_nt": "0-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": null
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN/pIBSSN",
+          "campo": "pIBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "3v2-4"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN/vIBSSN",
+          "campo": "vIBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "13v2"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN",
+          "campo": "gCBSSN",
+          "ocorrencia_nt": "0-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": null
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN/pCBSSN",
+          "campo": "pCBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "3v2-4"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN/vCBSSN",
+          "campo": "vCBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "13v2"
+        }
+      ],
       "documento_fiscal": "BP-e (BP-e, BP-e TM, BP-e TA)",
       "id": "bpe-nota-tecnica-2026-005-sn-v100",
       "pacote": "bpe-pl-bpe-100b-nt2026-005-rtc-sn-1-00",
@@ -3605,11 +3671,43 @@
       },
       "divergencias": [],
       "documento_fiscal": "CT-e/CT-e OS",
+      "id": "cte-nota-tecnica-2026-004-v1-02-svrs",
+      "pacote": "cte-pl-cte-400-nt2026-005-rtc-sn-1-00-svrs",
+      "tamanho_diverge": [],
+      "titulo": "Nota Técnica 2026.004 - v1.02",
+      "versao": "1.02"
+    },
+    {
+      "contagem": {
+        "confere": 18
+      },
+      "contagem_tamanho": {
+        "confere": 13,
+        "nao_comparavel": 5
+      },
+      "divergencias": [],
+      "documento_fiscal": "CT-e/CT-e OS",
       "id": "cte-nota-tecnica-2026-004-v101",
       "pacote": "cte-pl-cte-400-nt2026-005-rtc-sn-1-00-svrs",
       "tamanho_diverge": [],
       "titulo": "Nota Técnica 2026.004 v1.01 - Publicada em 30/10/2026",
       "versao": "1.01"
+    },
+    {
+      "contagem": {
+        "confere": 18
+      },
+      "contagem_tamanho": {
+        "confere": 13,
+        "nao_comparavel": 5
+      },
+      "divergencias": [],
+      "documento_fiscal": "CT-e/CT-e OS",
+      "id": "cte-nota-tecnica-2026-004-v102",
+      "pacote": "cte-pl-cte-400-nt2026-005-rtc-sn-1-00-svrs",
+      "tamanho_diverge": [],
+      "titulo": "Nota Técnica CT-e 2026.004 v1.02 - Publicada em 03/12/2026",
+      "versao": "1.02"
     },
     {
       "contagem": {
@@ -3742,6 +3840,72 @@
       "tamanho_diverge": [],
       "titulo": "Nota Técnica 2026.005_v1.00 - Publicada em 30/10/2026",
       "versao": "1.00"
+    },
+    {
+      "contagem": {
+        "ausente_no_schema": 6,
+        "confere": 5
+      },
+      "contagem_tamanho": {
+        "confere": 2,
+        "nao_comparavel": 3
+      },
+      "divergencias": [
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN",
+          "campo": "gIBSSN",
+          "ocorrencia_nt": "0-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": null
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN/pIBSSN",
+          "campo": "pIBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "3v2-4"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN/vIBSSN",
+          "campo": "vIBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "13v2"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN",
+          "campo": "gCBSSN",
+          "ocorrencia_nt": "0-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": null
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN/pCBSSN",
+          "campo": "pCBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "3v2-4"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN/vCBSSN",
+          "campo": "vCBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "13v2"
+        }
+      ],
+      "documento_fiscal": "CT-e/CT-e OS",
+      "id": "cte-nota-tecnica-2026-005-sn-v101",
+      "pacote": "cte-pl-cte-400-nt2026-005-rtc-sn-1-00-svrs",
+      "tamanho_diverge": [],
+      "titulo": "Nota Técnica CT-e 2026.005_v1.01 - Publicada em 03/12/2026",
+      "versao": "1.01"
     },
     {
       "contagem": {
@@ -4258,6 +4422,72 @@
       "tamanho_diverge": [],
       "titulo": "Nota Técnica 2026.002 v.1.01a - Publicada em 14/08/2026",
       "versao": "1.01a"
+    },
+    {
+      "contagem": {
+        "ausente_no_schema": 6,
+        "confere": 5
+      },
+      "contagem_tamanho": {
+        "confere": 2,
+        "nao_comparavel": 3
+      },
+      "divergencias": [
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN",
+          "campo": "gIBSSN",
+          "ocorrencia_nt": "0-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": null
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN/pIBSSN",
+          "campo": "pIBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "3v2-4"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gIBSSN/vIBSSN",
+          "campo": "vIBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "13v2"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN",
+          "campo": "gCBSSN",
+          "ocorrencia_nt": "0-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": null
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN/pCBSSN",
+          "campo": "pCBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "3v2-4"
+        },
+        {
+          "caminho_nt": "IBSCBSTot/gTribSN/gCBSSN/vCBSSN",
+          "campo": "vCBSSN",
+          "ocorrencia_nt": "1-1",
+          "pagina": 5,
+          "situacao": "ausente_no_schema",
+          "tamanho_nt": "13v2"
+        }
+      ],
+      "documento_fiscal": "NFCom",
+      "id": "nfcom-nota-tecnica-2026-005-sn-v1-01-svrs",
+      "pacote": "nfcom-pl-nfcom-1-00-nt2026-005-rtc-sn-1-00",
+      "tamanho_diverge": [],
+      "titulo": "Nota Técnica 2026.005 - Simples Nacional v1.01",
+      "versao": "1.01"
     },
     {
       "contagem": {
@@ -5908,6 +6138,35 @@
       "tamanho_diverge": [],
       "titulo": "Nota Técnica 2025.002 v1.53 - Publicada em 30/10/2026",
       "versao": "1.53"
+    },
+    {
+      "contagem": {
+        "confere": 86,
+        "ocorrencia_diverge": 1
+      },
+      "contagem_tamanho": {
+        "confere": 59,
+        "nao_comparavel": 28
+      },
+      "divergencias": [
+        {
+          "caminho_nt": "IBSCBSTot/vBCIBSCBS",
+          "caminho_schema": "NFe/infNFe/total/IBSCBSTot/vBCIBSCBS",
+          "campo": "vBCIBSCBS",
+          "ocorrencia_nt": "0-1",
+          "ocorrencia_schema": "1-1",
+          "pagina": 36,
+          "situacao": "ocorrencia_diverge",
+          "tamanho_nt": "13v2",
+          "tamanho_situacao": "confere"
+        }
+      ],
+      "documento_fiscal": "NF-e/NFC-e",
+      "id": "nfe-nt-2025-002-v1-60-rtc-nf-e-ibs-cbs-is",
+      "pacote": "nfe-pl-010g-v1-03",
+      "tamanho_diverge": [],
+      "titulo": "Nota Técnica 2025.002 v.1.60 - Publicada em 04/12/2026",
+      "versao": "1.60"
     },
     {
       "contagem": {
