@@ -2255,6 +2255,34 @@
       "versao": "1.01"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/bpe-nota-tecnica-2026-004-v1-02.pdf",
+      "data": "2026-12-03",
+      "documento_fiscal": "BP-e",
+      "id": "bpe-nota-tecnica-2026-004-v1-02",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "006f7c4c49d60d5d84bf7017258cba08fccda270c22a04c47a9b624a2b114e93",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica BP-e 2026.004_v1.02 - Publicada em 03/12/2026",
+      "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=D2LzkpdQzQ4=",
+      "versao": "1.02"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/bpe-nota-tecnica-2026-004-v1-02-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "BP-e",
+      "id": "bpe-nota-tecnica-2026-004-v1-02-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "c9617544d2429eab6e73235bfa802489530d4b573c19c317a585409580affe04",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.004 RTC v1.02",
+      "url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2026_004_v1.02.pdf",
+      "versao": "1.02"
+    },
+    {
       "acesso": "2026-11-09",
       "arquivo": "fontes/acervo/bpe-nota-tecnica-2026-005-sn-v1-00-svrs.pdf",
       "data": "2026-10-30",
@@ -2270,6 +2298,20 @@
       "versao": "1.00"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/bpe-nota-tecnica-2026-005-sn-v1-01-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "BP-e",
+      "id": "bpe-nota-tecnica-2026-005-sn-v1-01-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "ac3460535dedf139d66358028ead91abf026e1ce0b404598eb857db101470c97",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.005 - Simples Nacional v1.01",
+      "url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2026_005_SN_v1.01.pdf",
+      "versao": "1.01"
+    },
+    {
       "acesso": "2026-11-09",
       "arquivo": "fontes/acervo/bpe-nota-tecnica-2026-005-sn-v100.pdf",
       "data": "2026-10-30",
@@ -2282,6 +2324,20 @@
       "tipo": "nota.tecnica",
       "titulo": "Nota Técnica 2026.005_v1.00 - Publicada em 30/10/2026",
       "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=tsiloeZ6vBw=",
+      "versao": "1.00"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/bpe-nota-tecnica-2026-006-v1-00.pdf",
+      "data": "2026-12-07",
+      "documento_fiscal": "BP-e",
+      "id": "bpe-nota-tecnica-2026-006-v1-00",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "097082b33fcbc5db50cbb108ba3b53fd18b93d2f5d31950ca27f582721475a18",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica BP-e 2026.006 v1.00 - Publicada em 07/12/2026",
+      "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=41lDzlbw3co=",
       "versao": "1.00"
     },
     {
@@ -2916,6 +2972,20 @@
       "versao": "1.01"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/cte-nota-tecnica-2026-004-v1-02-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "CT-e/CT-e OS",
+      "id": "cte-nota-tecnica-2026-004-v1-02-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "15202ce8fce854cb1bc0b5d23e97268ab51844b34a89e06fb74c9294eb7ffc84",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.004 - v1.02",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_004_v1.02.pdf",
+      "versao": "1.02"
+    },
+    {
       "acesso": "2026-11-09",
       "arquivo": "fontes/acervo/cte-nota-tecnica-2026-004-v101.pdf",
       "data": "2026-10-30",
@@ -2929,6 +2999,20 @@
       "titulo": "Nota Técnica 2026.004 v1.01 - Publicada em 30/10/2026",
       "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=urai6j7wfLM=",
       "versao": "1.01"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/cte-nota-tecnica-2026-004-v102.pdf",
+      "data": "2026-12-03",
+      "documento_fiscal": "CT-e/CT-e OS",
+      "id": "cte-nota-tecnica-2026-004-v102",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "34a6033a96358b9e567b4675100c8b2c9033a8e96dc63318146b5ddf003046df",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica CT-e 2026.004 v1.02 - Publicada em 03/12/2026",
+      "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=FFpcPHMUmas=",
+      "versao": "1.02"
     },
     {
       "acesso": "2026-11-09",
@@ -2959,6 +3043,20 @@
       "titulo": "Nota Técnica 2026.005_v1.00 - Publicada em 30/10/2026",
       "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=AtaVevRXCIQ=",
       "versao": "1.00"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/cte-nota-tecnica-2026-005-sn-v101.pdf",
+      "data": "2026-12-03",
+      "documento_fiscal": "CT-e/CT-e OS",
+      "id": "cte-nota-tecnica-2026-005-sn-v101",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "38da0893a740784df85e21e4b939ab151ce93b6da3a0b75a371b431d6b16b7f6",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica CT-e 2026.005_v1.01 - Publicada em 03/12/2026",
+      "url": "https://www.cte.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=U8zlPsEGk4o=",
+      "versao": "1.01"
     },
     {
       "acesso": "2026-10-20",
@@ -3405,6 +3503,20 @@
       "versao": "1.01"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nf3e-nota-tecnica-2026-004-v1-02-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NF3e",
+      "id": "nf3e-nota-tecnica-2026-004-v1-02-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "f5877d4f5726dd8df137a86790e47f3a3cff94b9c5dd659ee088ceec83be62b6",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.004 v1.02",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?sistema=NF3E&tipoArquivo=3&nomeArquivo=NF3e_Nota_Tecnica_2026_004_v1.02.pdf",
+      "versao": "1.02"
+    },
+    {
       "acesso": "2026-10-20",
       "arquivo": "fontes/acervo/nf3e-pl-nf3e-1-00a-nt2025-001-rtc-1-14.zip",
       "data": "2026-03-13",
@@ -3598,6 +3710,20 @@
       "titulo": "Nota Técnica 2026.004 v1.01 - Publicada em 30/10/2026",
       "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=JfSmneST0Fc=",
       "versao": "1.01"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfag-nota-tecnica-2026-004-v1-02-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NFAg",
+      "id": "nfag-nota-tecnica-2026-004-v1-02-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "9e1cb9cf166f568ee3546b624f36293e9ef62a8807c6116048d2299c495495a6",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.004 v1.02",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFAG/DownloadArquivoEstatico/?sistema=NFAG&tipoArquivo=3&nomeArquivo=NFAg_Nota_Tecnica_2026_004_v1.02.pdf",
+      "versao": "1.02"
     },
     {
       "acesso": "2026-10-20",
@@ -3881,6 +4007,34 @@
       "tipo": "nota.tecnica",
       "titulo": "Nota Técnica 2026.004 v1.01 - Publicada em 30/10/2026",
       "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=l1zCFp1N84c=",
+      "versao": "1.01"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfcom-nota-tecnica-2026-004-v1-02-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NFCom",
+      "id": "nfcom-nota-tecnica-2026-004-v1-02-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "3edceaca4df074719432cc86d6c645967d32117655e94264ade5beecc0d40d2a",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.004 v1.02",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2026_004_v1.02.pdf",
+      "versao": "1.02"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfcom-nota-tecnica-2026-005-sn-v1-01-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NFCom",
+      "id": "nfcom-nota-tecnica-2026-005-sn-v1-01-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "686a02619b85cb181c13cc922b673bd73b0aac1ff8eab08c23d01ba26cef0cf8",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.005 - Simples Nacional v1.01",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2026_005_SN_v1.01.pdf",
       "versao": "1.01"
     },
     {
@@ -4705,6 +4859,20 @@
       "versao": "1.53"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfe-nt-2025-002-v1-60-rtc-nf-e-ibs-cbs-is.pdf",
+      "data": "2026-12-04",
+      "documento_fiscal": "NF-e/NFC-e",
+      "id": "nfe-nt-2025-002-v1-60-rtc-nf-e-ibs-cbs-is",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "b69b3f471ca3c9b9ade0a2c7d3201c7757e5b1771c9dca38a3eedf0912179df1",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2025.002 v.1.60 - Publicada em 04/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=t%20PfSKHC1jQ=",
+      "versao": "1.60"
+    },
+    {
       "acesso": "2026-10-20",
       "arquivo": "fontes/acervo/nfe-nt-2026-001-nf-e-v1-00-paa.pdf",
       "data": "2026-04-22",
@@ -4855,6 +5023,20 @@
       "versao": "1.00"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfe-nt-2026-005-v1-01-rtc-simplesnacional.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NF-e/NFC-e",
+      "id": "nfe-nt-2026-005-v1-01-rtc-simplesnacional",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "1fc8ba27a0aff4037aaad2a1a2af0f884f8b16d8f8ffc4d0be3b0468325ad897",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.005 v1.01 - Publicada em 02/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=zSgnErINMF8=",
+      "versao": "1.01"
+    },
+    {
       "acesso": "2026-10-20",
       "arquivo": "fontes/acervo/nfe-nt-2026-006-v1-00-rtc-vinculacaopagamento.pdf",
       "data": "2026-08-25",
@@ -4900,6 +5082,20 @@
       "versao": "1.01"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfe-nt-2026-006-v1-02-rtc-vinculacaopagamento.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NF-e/NFC-e",
+      "id": "nfe-nt-2026-006-v1-02-rtc-vinculacaopagamento",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "4d039fe427cb386f8c8eb55d1d580a2e83d01c02a7fe3eaedf6b4a358dc8eb1d",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.006 v1.02 - Publicada em 02/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=G/xTZsy3NEA=",
+      "versao": "1.02"
+    },
+    {
       "acesso": "2026-10-20",
       "arquivo": "fontes/acervo/nfe-nt-2026-008-v1-00-rtc-valorliquidoproduto.pdf",
       "data": "2026-10-01",
@@ -4928,6 +5124,48 @@
       "titulo": "Nota Técnica 2026.008 v1.01 - Publicada em 30/10/2026",
       "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=PVjdIcA/H2s=",
       "versao": "1.01"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfe-nt-2026-008-v1-02-rtc-valorliquido.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NF-e/NFC-e",
+      "id": "nfe-nt-2026-008-v1-02-rtc-valorliquido",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "49d4da8503c3e2bb6eee29c010dd9ad2d19baa1d416656687a3e3010e363d12e",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.008 v1.02 - Publicada em 02/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=rOcNQUi7Alw=",
+      "versao": "1.02"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfe-nt-2026-010-v1-10-danfe-rtc.pdf",
+      "data": "2026-12-07",
+      "documento_fiscal": "NF-e/NFC-e",
+      "id": "nfe-nt-2026-010-v1-10-danfe-rtc",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "dec1f729551516cd52260b81f476c3f2c2339f01d1810b65bd83456a5001c720",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.010 v.1.10 - Publicada em 07/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bKlqICSxX2g=",
+      "versao": "1.10"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfe-nt-2026-011-v1-00-rtc-eventos.pdf",
+      "data": "2026-12-07",
+      "documento_fiscal": "NF-e/NFC-e",
+      "id": "nfe-nt-2026-011-v1-00-rtc-eventos",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "d74a49a2a8260f776ff45bc1f1e0bd2663b76a92f81d1fb8d2c448420e545196",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.011 v.1.00 - Publicada em 07/12/2026",
+      "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lCYgbVn2A/A=",
+      "versao": "1.00"
     },
     {
       "acesso": "2026-10-20",
@@ -5377,6 +5615,20 @@
       "titulo": "Nota Técnica 2026.004 v1.01 - Publicada em 30/10/2026",
       "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ZF+Shyl27wI=",
       "versao": "1.01"
+    },
+    {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfgas-nota-tecnica-2026-004-v1-02-svrs.pdf",
+      "data": "2026-12-02",
+      "documento_fiscal": "NFGas",
+      "id": "nfgas-nota-tecnica-2026-004-v1-02-svrs",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "3ceedda099492c0afa3bc133457ea87b6d7bb6bd2043d922d1d1b47a512a3b1e",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica 2026.004 v1.02",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFGAS/DownloadArquivoEstatico/?sistema=NFGAS&tipoArquivo=3&nomeArquivo=NFGas_Nota_Tecnica_2026_004_v1.02.pdf",
+      "versao": "1.02"
     },
     {
       "acesso": "2026-10-20",
@@ -5947,6 +6199,20 @@
       "versao": "1.01"
     },
     {
+      "acesso": "2026-12-08",
+      "arquivo": "fontes/acervo/nfse-nota-tecnica-se-cgnfs-e-no-009-versao-1-02-23-10-2026.pdf",
+      "data": "2026-10-23",
+      "documento_fiscal": "NFS-e",
+      "id": "nfse-nota-tecnica-se-cgnfs-e-no-009-versao-1-02-23-10-2026",
+      "nivel": 6,
+      "orgao": "ENCAT/RFB/CGIBS e administrações do DF-e (portal oficial)",
+      "sha256": "1f68683881d15ec09af01a786ed52861dad0af18d5878665d23d082a5f75a3b0",
+      "tipo": "nota.tecnica",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+      "versao": "1.02"
+    },
+    {
       "acesso": "2026-11-09",
       "arquivo": "fontes/acervo/nfse-via-anexo-iv-leiautesrn-adn-snnfsevia-v1-00-05.xlsx",
       "data": "2026-10-13",
@@ -6047,7 +6313,7 @@
     }
   ],
   "totais": {
-    "arquivados": 418,
+    "arquivados": 437,
     "bloqueados": 0,
     "por_tipo": {
       "ajuste.sinief": 6,
@@ -6064,7 +6330,7 @@
       "leiaute": 17,
       "medida.provisoria": 1,
       "nota": 3,
-      "nota.tecnica": 134,
+      "nota.tecnica": 153,
       "portaria": 47,
       "recomendacao": 1,
       "resolucao": 32,
